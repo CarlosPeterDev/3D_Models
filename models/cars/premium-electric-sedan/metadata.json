@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.1",
+  "name": "Premium Electric Sedan",
+  "category": "vehicles",
+  "subcategory": null,
+  "license": "See package README; asset-specific license must be confirmed.",
+  "generated_at_utc": "2027-01-01T21:49:12.129553+00:00",
+  "engine": "sculta",
+  "sculta_command": "./target/release/sculta",
+  "prompt": "Create a realistic, premium, modern electric sports sedan inspired by the design language of Tesla vehicles",
+  "format": "glb",
+  "quality": "high",
+  "source_script": "models/cars/premium-electric-sedan/premium-electric-sedan.sculta",
+  "destination": "models/cars/premium-electric-sedan/premium-electric-sedan.glb",
+  "previews": [
+    "preview/quad.png",
+    "preview/front.png",
+    "preview/side.png",
+    "preview/rear.png",
+    "preview/iso.png",
+    "preview/phone.png"
+  ],
+  "video": "preview/turntable.mp4",
+  "pbr_enrichment": {
+    "input": "out/models/cars/premium-electric-sedan/.raw_premium-electric-sedan.glb",
+    "output": "out/models/cars/premium-electric-sedan/premium-electric-sedan.glb",
+    "texture_size": 256,
+    "uvs_added": 24,
+    "materials_enriched": 20,
+    "total_textures": 80,
+    "total_images": 80,
+    "profiles": [
+      {
+        "name": "alloy_rim_machined",
+        "profile": "alloy_rim"
+      },
+      {
+        "name": "glass_tinted_roof",
+        "profile": "glass"
+      },
+      {
+        "name": "metallic_paint_pearl",
+        "profile": "metallic_paint"
+      },
+      {
+        "name": "brake_caliper_crimson",
+        "profile": "brake_caliper"
+      },
+      {
+        "name": "brake_disc_steel",
+        "profile": "brake_disc"
+      },
+      {
+        "name": "dark_trim_camera",
+        "profile": "alloy_rim"
+      },
+      {
+        "name": "dark_trim_diffuser",
+        "profile": "alloy_rim"
+      },
+      {
+        "name": "dark_trim_handle",
+        "profile": "alloy_rim"
+      },
+      {
+        "name": "dark_trim_seam",
+        "profile": "alloy_rim"
+      },
+      {
+        "name": "dark_trim_grille",
+        "profile": "alloy_rim"
+      },
+      {
+        "name": "dark_trim_splitter",
+        "profile": "alloy_rim"
+      },
+      {
+        "name": "headlight_drl_led",
+        "profile": "lamp"
+      },
+      {
+        "name": "dark_trim_housing",
+        "profile": "alloy_rim"
+      },
+      {
+        "name": "dark_trim_mirror",
+        "profile": "alloy_rim"
+      },
+      {
+        "name": "dark_trim_carbon",
+        "profile": "alloy_rim"
+      },
+      {
+        "name": "dark_trim_skirt",
+        "profile": "alloy_rim"
+      },
+      {
+        "name": "dark_trim_housing",
+        "profile": "alloy_rim"
+      },
+      {
+        "name": "taillight_led_red",
+        "profile": "lamp"
+      },
+      {
+        "name": "rubber_tire_tread",
+        "profile": "rubber_tire"
+      },
+      {
+        "name": "dark_trim_underbody",
+        "profile": "metallic_paint"
+      }
+    ],
+    "extensions_used": [
+      "KHR_materials_emissive_strength",
+      "KHR_materials_ior",
+      "KHR_materials_transmission",
+      "KHR_materials_clearcoat"
+    ]
+  },
+  "validation_summary": {
+    "valid": true,
+    "size_bytes": 4457864,
+    "triangles": 10168,
+    "vertices": 9134,
+    "materials": 20,
+    "textures": 80,
+    "dimensions_m": {
+      "x": 4.8975,
+      "y": 1.6168,
+      "z": 2.21
+    }
+  },
+  "custom_metadata": {
+    "category": "vehicles",
+    "style": "realistic-modern-ev-sedan",
+    "target_use": "game-asset",
+    "units": "meters",
+    "wheelbase_m": 2.88,
+    "generation_request": "first-premium-electric-sedan"
+  },
+  "github_run_id": "53204551717",
+  "github_sha": "e9910a704721fcca3b838d284c3fa34a6ea2c1c3",
+  "viewer": "viewer.html"
+}
