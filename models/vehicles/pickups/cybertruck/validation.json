@@ -1,0 +1,67 @@
+{
+  "valid": true,
+  "path": "models/vehicles/pickups/cybertruck/cybertruck.glb",
+  "size_bytes": 4342092,
+  "size_mb": 4.141,
+  "gltf_version": "2.0",
+  "generator": "sculta-core 0.6.0",
+  "scenes": 1,
+  "nodes": 65,
+  "meshes": 21,
+  "primitives": 21,
+  "vertices": 4252,
+  "triangles": 6044,
+  "materials": 21,
+  "material_names": [
+    "Graphite wheel-arch trim",
+    "Bed liner",
+    "Stainless trim",
+    "Brushed stainless steel",
+    "Graphite underbody",
+    "Panel gaps",
+    "Dark titanium",
+    "White LED",
+    "Front fascia",
+    "Forged alloy",
+    "Dark hub centres",
+    "Side glass",
+    "Mirror housing",
+    "Red LED",
+    "Rear fascia",
+    "Machined alloy rim",
+    "Sensor black",
+    "Side protection",
+    "Alloy turbine spokes",
+    "All-terrain rubber",
+    "Smoked glass"
+  ],
+  "textures": 84,
+  "images": 84,
+  "missing_images": 0,
+  "primitives_with_normals": 21,
+  "primitives_with_uvs": 21,
+  "primitives_with_material": 21,
+  "extensions_used": [
+    "KHR_materials_emissive_strength",
+    "KHR_materials_clearcoat"
+  ],
+  "dimensions_m": {
+    "x": 6.0325,
+    "y": 1.9375,
+    "z": 2.5025
+  },
+  "bounds_m": {
+    "min": [
+      -3.05,
+      0.13,
+      -1.235
+    ],
+    "max": [
+      2.9825,
+      2.0675,
+      1.2675
+    ]
+  },
+  "errors": [],
+  "warnings": []
+}

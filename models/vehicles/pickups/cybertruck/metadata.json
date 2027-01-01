@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.1",
+  "name": "Cybertruck",
+  "category": "uncategorized",
+  "subcategory": null,
+  "license": "See package README; asset-specific license must be confirmed.",
+  "generated_at_utc": "2027-01-01T18:08:58.491929+00:00",
+  "engine": "sculta",
+  "sculta_command": "./target/release/sculta",
+  "prompt": "Create a highly detailed, realistic Tesla Cybertruck pickup truck model. Accurate angular stainless-steel exoskeleton, correct proportions, sloped windshield, sharp geometric body panels, realistic wheel arches, four properly positioned rubber tires with detailed alloy rims, headlights, light bar, windows, mirrors, bumpers, underbody, and subtle physically based materials. Keep all vehicle geometry aligned to the vehicle's longitudinal axis and upright with Z as up. Produce a clean professional automotive product model with no ground plane or unrelated objects.",
+  "format": "glb",
+  "quality": "high",
+  "source_script": "scripts/cybertruck.sculta",
+  "destination": "models/vehicles/pickups/cybertruck/cybertruck.glb",
+  "previews": [
+    "preview/quad.png",
+    "preview/front.png",
+    "preview/side.png",
+    "preview/rear.png",
+    "preview/iso.png",
+    "preview/phone.png"
+  ],
+  "pbr_enrichment": {
+    "input": "out/models/vehicles/pickups/cybertruck/.raw_cybertruck.glb",
+    "output": "out/models/vehicles/pickups/cybertruck/cybertruck.glb",
+    "texture_size": 256,
+    "uvs_added": 21,
+    "materials_enriched": 21,
+    "total_textures": 84,
+    "total_images": 84,
+    "profiles": [
+      {
+        "name": "Graphite wheel-arch trim",
+        "profile": "alloy_rim"
+      },
+      {
+        "name": "Bed liner",
+        "profile": "dark_trim"
+      },
+      {
+        "name": "Stainless trim",
+        "profile": "metallic_paint"
+      },
+      {
+        "name": "Brushed stainless steel",
+        "profile": "metallic_paint"
+      },
+      {
+        "name": "Graphite underbody",
+        "profile": "metallic_paint"
+      },
+      {
+        "name": "Panel gaps",
+        "profile": "dark_trim"
+      },
+      {
+        "name": "Dark titanium",
+        "profile": "dark_trim"
+      },
+      {
+        "name": "White LED",
+        "profile": "lamp"
+      },
+      {
+        "name": "Front fascia",
+        "profile": "dark_trim"
+      },
+      {
+        "name": "Forged alloy",
+        "profile": "alloy_rim"
+      },
+      {
+        "name": "Dark hub centres",
+        "profile": "alloy_rim"
+      },
+      {
+        "name": "Side glass",
+        "profile": "glass"
+      },
+      {
+        "name": "Mirror housing",
+        "profile": "dark_trim"
+      },
+      {
+        "name": "Red LED",
+        "profile": "lamp"
+      },
+      {
+        "name": "Rear fascia",
+        "profile": "dark_trim"
+      },
+      {
+        "name": "Machined alloy rim",
+        "profile": "alloy_rim"
+      },
+      {
+        "name": "Sensor black",
+        "profile": "dark_trim"
+      },
+      {
+        "name": "Side protection",
+        "profile": "dark_trim"
+      },
+      {
+        "name": "Alloy turbine spokes",
+        "profile": "alloy_rim"
+      },
+      {
+        "name": "All-terrain rubber",
+        "profile": "rubber_tire"
+      },
+      {
+        "name": "Smoked glass",
+        "profile": "glass"
+      }
+    ],
+    "extensions_used": [
+      "KHR_materials_emissive_strength",
+      "KHR_materials_clearcoat"
+    ]
+  },
+  "validation_summary": {
+    "valid": true,
+    "size_bytes": 4342092,
+    "triangles": 6044,
+    "vertices": 4252,
+    "materials": 21,
+    "textures": 84,
+    "dimensions_m": {
+      "x": 6.0325,
+      "y": 1.9375,
+      "z": 2.5025
+    }
+  },
+  "custom_metadata": {},
+  "github_run_id": "53177900180",
+  "github_sha": "7fae7e92794e633c5cf3ade51100936cf48db0ee",
+  "viewer": "viewer.html"
+}

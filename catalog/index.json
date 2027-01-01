@@ -2,13 +2,52 @@
   "schema_version": 1,
   "title": "3D Models Marketplace",
   "categories": [
-    {"slug":"vehicles","title":"Vehicles","path":"models/vehicles/"},
-    {"slug":"architecture","title":"Architecture","path":"models/architecture/"},
-    {"slug":"characters","title":"Characters","path":"models/characters/"},
-    {"slug":"props","title":"Props","path":"models/props/"},
-    {"slug":"nature","title":"Nature","path":"models/nature/"},
-    {"slug":"sci-fi","title":"Sci-fi","path":"models/sci-fi/"},
-    {"slug":"scenes","title":"Scenes","path":"models/scenes/"}
+    {
+      "slug": "vehicles",
+      "title": "Vehicles",
+      "path": "models/vehicles/"
+    },
+    {
+      "slug": "architecture",
+      "title": "Architecture",
+      "path": "models/architecture/"
+    },
+    {
+      "slug": "characters",
+      "title": "Characters",
+      "path": "models/characters/"
+    },
+    {
+      "slug": "props",
+      "title": "Props",
+      "path": "models/props/"
+    },
+    {
+      "slug": "nature",
+      "title": "Nature",
+      "path": "models/nature/"
+    },
+    {
+      "slug": "sci-fi",
+      "title": "Sci-fi",
+      "path": "models/sci-fi/"
+    },
+    {
+      "slug": "scenes",
+      "title": "Scenes",
+      "path": "models/scenes/"
+    }
   ],
-  "models": []
+  "models": [
+    {
+      "name": "Cybertruck",
+      "category": "uncategorized",
+      "subcategory": null,
+      "path": "models/vehicles/pickups/cybertruck",
+      "format": "glb",
+      "destination": "models/vehicles/pickups/cybertruck/cybertruck.glb",
+      "metadata": "models/vehicles/pickups/cybertruck/metadata.json",
+      "preview": "models/vehicles/pickups/cybertruck/preview/phone.png"
+    }
+  ]
 }
