@@ -53,17 +53,6 @@
       "destination": "models/vehicles/pickups/cybertruck/cybertruck.glb",
       "metadata": "models/vehicles/pickups/cybertruck/metadata.json",
       "preview": "models/vehicles/pickups/cybertruck/preview/phone.png"
-    },
-    {
-      "name": "Premium Electric Sedan",
-      "category": "vehicles",
-      "subcategory": null,
-      "path": "models/cars/premium-electric-sedan",
-      "format": "glb",
-      "destination": "models/cars/premium-electric-sedan/premium-electric-sedan.glb",
-      "metadata": "models/cars/premium-electric-sedan/metadata.json",
-      "preview": "models/cars/premium-electric-sedan/preview/phone.png",
-      "video": "models/cars/premium-electric-sedan/preview/turntable.mp4"
     }
   ]
 }
