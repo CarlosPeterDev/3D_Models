@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/CarlosPeterDev/3D_Models/main/catalog/model.schema.json",
+  "title": "3D Marketplace Model Metadata",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "name",
+    "category",
+    "format",
+    "destination",
+    "generated_at_utc",
+    "validation_summary"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": [
+        "string",
+        "number"
+      ]
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "category": {
+      "type": "string",
+      "minLength": 1
+    },
+    "subcategory": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "license": {
+      "type": "string"
+    },
+    "generated_at_utc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "engine": {
+      "type": "string"
+    },
+    "prompt": {
+      "type": "string"
+    },
+    "format": {
+      "type": "string",
+      "enum": [
+        "glb",
+        "gltf",
+        "obj",
+        "stl",
+        "3mf",
+        "step"
+      ]
+    },
+    "quality": {
+      "type": "string"
+    },
+    "source_script": {
+      "type": "string"
+    },
+    "destination": {
+      "type": "string"
+    },
+    "previews": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "viewer": {
+      "type": "string"
+    },
+    "validation_summary": {
+      "type": "object",
+      "required": [
+        "valid"
+      ],
+      "properties": {
+        "valid": {
+          "type": "boolean"
+        },
+        "size_bytes": {
+          "type": "integer"
+        },
+        "triangles": {
+          "type": "integer"
+        },
+        "vertices": {
+          "type": "integer"
+        },
+        "materials": {
+          "type": "integer"
+        },
+        "textures": {
+          "type": "integer"
+        },
+        "dimensions_m": {
+          "type": "object"
+        }
+      }
+    },
+    "custom_metadata": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}
