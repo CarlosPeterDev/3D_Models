@@ -1,0 +1,180 @@
+{
+  "schema_version": "1.1",
+  "name": "Sculta Reference Phone",
+  "category": "electronics",
+  "subcategory": "smartphones",
+  "license": "MIT",
+  "generated_at_utc": "2027-01-01T21:58:58.744538+00:00",
+  "engine": "sculta",
+  "sculta_command": "./target/release/sculta",
+  "prompt": "Highly detailed photorealistic generic premium smartphone with titanium perimeter frame, curved corners, front OLED glass and restrained UI, graphite rear glass, triple rear camera optics with metal rings and flash, front punch-hole camera, tactile side buttons, USB-C port, speaker perforations and antenna seams. Accurate 158 x 76 x 9.8 mm proportions. No manufacturer logos or trademarked industrial design.",
+  "format": "glb",
+  "quality": "high",
+  "source_script": "models/phones/sculta-reference-phone/sculta-reference-phone.sculta",
+  "destination": "models/electronics/phones/sculta-reference-phone/sculta-reference-phone.glb",
+  "previews": [
+    "preview/quad.png",
+    "preview/front.png",
+    "preview/side.png",
+    "preview/rear.png",
+    "preview/iso.png",
+    "preview/phone.png"
+  ],
+  "video": "preview/turntable.mp4",
+  "pbr_enrichment": {
+    "input": "out/models/electronics/phones/sculta-reference-phone/.raw_sculta-reference-phone.glb",
+    "output": "out/models/electronics/phones/sculta-reference-phone/sculta-reference-phone.glb",
+    "texture_size": 256,
+    "uvs_added": 30,
+    "materials_enriched": 29,
+    "total_textures": 116,
+    "total_images": 116,
+    "profiles": [
+      {
+        "name": "antenna_polymer",
+        "profile": "dark_trim"
+      },
+      {
+        "name": "camera_aperture_black",
+        "profile": "dark_trim"
+      },
+      {
+        "name": "dual_tone_led_flash",
+        "profile": "lamp"
+      },
+      {
+        "name": "camera_island_ceramic",
+        "profile": "dark_trim"
+      },
+      {
+        "name": "camera_lens_glass",
+        "profile": "glass"
+      },
+      {
+        "name": "camera_ring_anodized",
+        "profile": "metallic_paint"
+      },
+      {
+        "name": "display_glass",
+        "profile": "glass"
+      },
+      {
+        "name": "ui_dock_glass",
+        "profile": "glass"
+      },
+      {
+        "name": "frame_titanium",
+        "profile": "metallic_paint"
+      },
+      {
+        "name": "front_camera_lens",
+        "profile": "glass"
+      },
+      {
+        "name": "front_camera_bezel",
+        "profile": "dark_trim"
+      },
+      {
+        "name": "ui_icon_camera",
+        "profile": "dark_trim"
+      },
+      {
+        "name": "ui_icon_blue",
+        "profile": "dark_trim"
+      },
+      {
+        "name": "ui_icon_pink",
+        "profile": "dark_trim"
+      },
+      {
+        "name": "ui_icon_map",
+        "profile": "dark_trim"
+      },
+      {
+        "name": "ui_icon_violet",
+        "profile": "dark_trim"
+      },
+      {
+        "name": "ui_icon_green",
+        "profile": "dark_trim"
+      },
+      {
+        "name": "ui_icon_settings",
+        "profile": "dark_trim"
+      },
+      {
+        "name": "button_titanium",
+        "profile": "metallic_paint"
+      },
+      {
+        "name": "rear_graphite_glass",
+        "profile": "glass"
+      },
+      {
+        "name": "rear_mark_titanium",
+        "profile": "metallic_paint"
+      },
+      {
+        "name": "ui_search_widget",
+        "profile": "dark_trim"
+      },
+      {
+        "name": "sim_tray_seam",
+        "profile": "dark_trim"
+      },
+      {
+        "name": "speaker_grille_black",
+        "profile": "dark_trim"
+      },
+      {
+        "name": "ui_status_white",
+        "profile": "dark_trim"
+      },
+      {
+        "name": "microphone_aperture",
+        "profile": "dark_trim"
+      },
+      {
+        "name": "usb_c_inner_metal",
+        "profile": "metallic_paint"
+      },
+      {
+        "name": "usb_c_recess",
+        "profile": "dark_trim"
+      },
+      {
+        "name": "ui_weather_widget",
+        "profile": "dark_trim"
+      }
+    ],
+    "extensions_used": [
+      "KHR_materials_emissive_strength",
+      "KHR_materials_ior",
+      "KHR_materials_transmission",
+      "KHR_materials_clearcoat"
+    ]
+  },
+  "validation_summary": {
+    "valid": true,
+    "size_bytes": 7046520,
+    "triangles": 6684,
+    "vertices": 5616,
+    "materials": 29,
+    "textures": 116,
+    "dimensions_m": {
+      "x": 0.0792,
+      "y": 0.1598,
+      "z": 0.0126
+    }
+  },
+  "custom_metadata": {
+    "category": "electronics",
+    "subcategory": "smartphones",
+    "description": "Independent premium smartphone reference model generated natively by Sculta.",
+    "license": "MIT",
+    "design_revision": "1.0.2"
+  },
+  "github_run_id": "53205680245",
+  "github_sha": "2351281d47d2db47ee346de2b4b4007cc68779b2",
+  "viewer": "viewer.html"
+}

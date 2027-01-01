@@ -1,0 +1,77 @@
+{
+  "valid": true,
+  "path": "models/electronics/phones/sculta-reference-phone/sculta-reference-phone.glb",
+  "size_bytes": 7046520,
+  "size_mb": 6.72,
+  "gltf_version": "2.0",
+  "generator": "sculta-core 0.6.0",
+  "scenes": 1,
+  "nodes": 32,
+  "meshes": 30,
+  "primitives": 30,
+  "vertices": 5616,
+  "triangles": 6684,
+  "materials": 29,
+  "material_names": [
+    "antenna_polymer",
+    "camera_aperture_black",
+    "dual_tone_led_flash",
+    "camera_island_ceramic",
+    "camera_lens_glass",
+    "camera_ring_anodized",
+    "display_glass",
+    "ui_dock_glass",
+    "frame_titanium",
+    "front_camera_lens",
+    "front_camera_bezel",
+    "ui_icon_camera",
+    "ui_icon_blue",
+    "ui_icon_pink",
+    "ui_icon_map",
+    "ui_icon_violet",
+    "ui_icon_green",
+    "ui_icon_settings",
+    "button_titanium",
+    "rear_graphite_glass",
+    "rear_mark_titanium",
+    "ui_search_widget",
+    "sim_tray_seam",
+    "speaker_grille_black",
+    "ui_status_white",
+    "microphone_aperture",
+    "usb_c_inner_metal",
+    "usb_c_recess",
+    "ui_weather_widget"
+  ],
+  "textures": 116,
+  "images": 116,
+  "missing_images": 0,
+  "primitives_with_normals": 30,
+  "primitives_with_uvs": 30,
+  "primitives_with_material": 30,
+  "extensions_used": [
+    "KHR_materials_emissive_strength",
+    "KHR_materials_ior",
+    "KHR_materials_transmission",
+    "KHR_materials_clearcoat"
+  ],
+  "dimensions_m": {
+    "x": 0.0792,
+    "y": 0.1598,
+    "z": 0.0126
+  },
+  "bounds_m": {
+    "min": [
+      -0.0396,
+      -0.0802,
+      -0.0066
+    ],
+    "max": [
+      0.0396,
+      0.0796,
+      0.006
+    ]
+  },
+  "errors": [],
+  "warnings": []
+}

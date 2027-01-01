@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sculta Reference Phone — 3D Viewer</title>
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; background: #0b111b; color: #eef4fa; font: 15px system-ui, sans-serif; }
+    main { min-height: 100vh; display: grid; grid-template-rows: auto minmax(360px, 1fr) auto auto; padding: 20px; gap: 14px; }
+    header, footer { max-width: 1100px; width: 100%; margin: auto; }
+    h1 { margin: 0 0 6px; font-size: clamp(22px, 4vw, 34px); }
+    p { margin: 0; color: #9eafc2; }
+    model-viewer { width: 100%; height: min(62vh, 720px); min-height: 360px; background: radial-gradient(ellipse at center, #25364b, #0b111b 70%); border: 1px solid #26374a; border-radius: 18px; }
+    video { display: block; width: 100%; max-height: 420px; border: 1px solid #26374a; border-radius: 18px; background: #05080d; }
+    footer { font-size: 13px; color: #9eafc2; }
+  </style>
+</head>
+<body>
+  <main>
+    <header><h1>Sculta Reference Phone</h1><p>Native Sculta model · GLB · Metric units</p></header>
+    <model-viewer src="./sculta-reference-phone.glb" camera-controls auto-rotate shadow-intensity="1" exposure="1" environment-image="neutral" interaction-prompt="auto" loading="eager" ar></model-viewer>
+    <video controls loop muted playsinline preload="metadata" src="./preview/turntable.mp4"></video>
+    <footer>Independent generic smartphone design created with Sculta.</footer>
+  </main>
+</body>
+</html>

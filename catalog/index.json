@@ -45,6 +45,17 @@
   ],
   "models": [
     {
+      "name": "Sculta Reference Phone",
+      "category": "electronics",
+      "subcategory": "smartphones",
+      "path": "models/electronics/phones/sculta-reference-phone",
+      "format": "glb",
+      "destination": "models/electronics/phones/sculta-reference-phone/sculta-reference-phone.glb",
+      "metadata": "models/electronics/phones/sculta-reference-phone/metadata.json",
+      "preview": "models/electronics/phones/sculta-reference-phone/preview/phone.png",
+      "video": "models/electronics/phones/sculta-reference-phone/preview/turntable.mp4"
+    },
+    {
       "name": "Cybertruck",
       "category": "uncategorized",
       "subcategory": null,
