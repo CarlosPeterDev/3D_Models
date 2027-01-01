@@ -42,6 +42,9 @@ jobs:
               raise SystemExit(f"Validation is not passing: {sys.argv[2]}")
           if not metadata.get("format"):
               raise SystemExit(f"Missing format in {sys.argv[1]}")
+          video = metadata.get("video")
+          if video and not (pathlib.Path(sys.argv[1]).parent / video).is_file():
+              raise SystemExit(f"Missing turntable video: {video}")
           PY
             if ! find "$dir" -maxdepth 1 -type f \( -name '*.glb' -o -name '*.gltf' -o -name '*.obj' -o -name '*.stl' -o -name '*.3mf' -o -name '*.step' \) | grep -q .; then
               echo "No supported model file in $dir" >&2

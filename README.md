@@ -10,6 +10,7 @@ Browse models, inspect mobile-friendly previews, read technical metadata and val
 |---|---|
 | [Vehicles](models/vehicles/) | Cars, pickups, motorcycles and transport |
 | [Architecture](models/architecture/) | Buildings, interiors and structures |
+| [Electronics](models/electronics/) | Phones, devices and consumer electronics |
 | [Characters](models/characters/) | People, creatures and avatars |
 | [Props](models/props/) | Everyday objects, tools and equipment |
 | [Nature](models/nature/) | Plants, rocks and natural assets |
@@ -31,6 +32,7 @@ models/<category>/<subcategory>/<model-slug>/
     front.png
     side.png
     rear.png
+    turntable.mp4 (when available)
 ```
 
 Use lowercase kebab-case names. Generation scripts stay in the creator repository, not in this marketplace.

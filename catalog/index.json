@@ -3,11 +3,6 @@
   "title": "3D Models Marketplace",
   "categories": [
     {
-      "slug": "vehicles",
-      "title": "Vehicles",
-      "path": "models/vehicles/"
-    },
-    {
       "slug": "architecture",
       "title": "Architecture",
       "path": "models/architecture/"
@@ -18,9 +13,9 @@
       "path": "models/characters/"
     },
     {
-      "slug": "props",
-      "title": "Props",
-      "path": "models/props/"
+      "slug": "electronics",
+      "title": "Electronics",
+      "path": "models/electronics/"
     },
     {
       "slug": "nature",
@@ -28,14 +23,24 @@
       "path": "models/nature/"
     },
     {
-      "slug": "sci-fi",
-      "title": "Sci-fi",
-      "path": "models/sci-fi/"
+      "slug": "props",
+      "title": "Props",
+      "path": "models/props/"
     },
     {
       "slug": "scenes",
       "title": "Scenes",
       "path": "models/scenes/"
+    },
+    {
+      "slug": "sci-fi",
+      "title": "Sci-fi",
+      "path": "models/sci-fi/"
+    },
+    {
+      "slug": "vehicles",
+      "title": "Vehicles",
+      "path": "models/vehicles/"
     }
   ],
   "models": [
